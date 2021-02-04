@@ -4,7 +4,7 @@ Also NOTE: this requires a Clang Plugin and Clang CUDA, which both are not offic
 
 ## Dependencies (non-exhaustive)
 - Ninja
-- LLVM (patched with [D69322](https://reviews.llvm.org/D69322))
+- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), already included in the main branch, due for LLVM 13)
 - Boost (built for Clang toolchain, tested with 1.70)
 - Python 3
 
@@ -21,11 +21,11 @@ LLVM currently does not officially support Clang plugins on Windows. As hipSYCL 
   - See [LLVM docs](https://llvm.org/docs/CMake.html#id12) for available options.
 - Build and install LLVM using `ninja` and `ninja install`
 
-A full install might look like:
+A full install might look like this:
 ```shell
 git clone https://github.com/llvm/llvm-project llvm
 cd llvm
-git am --3way --ignore-space-change --keep-cr "../hipSYCL/doc/llvmPatchWindows.diff"
+git am --3way --ignore-space-change --keep-cr "D69322.diff"
 # check whether there were merge conflicts.. and if so, solve them
 mkdir build && cd build
 set CC=cl
