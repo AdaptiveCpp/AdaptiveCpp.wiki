@@ -22,11 +22,12 @@ LLVM currently does not officially support Clang plugins on Windows. As hipSYCL 
 - Build and install LLVM using `ninja` and `ninja install`
 
 A full install might look like this:
-```shell
+```batch
 git clone https://github.com/llvm/llvm-project llvm
 cd llvm
-git am --3way --ignore-space-change --keep-cr "D69322.diff"
-# check whether there were merge conflicts.. and if so, solve them
+@rem if not using LLVM 13 execute the next line:
+@rem git am --3way --ignore-space-change --keep-cr "D69322.diff"
+@rem check whether there were merge conflicts.. and if so, solve them
 mkdir build && cd build
 set CC=cl
 set CXX=cl
