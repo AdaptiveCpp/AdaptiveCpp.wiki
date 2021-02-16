@@ -4,7 +4,7 @@ Also NOTE: this requires a Clang Plugin and Clang CUDA, which both are not offic
 
 ## Dependencies (non-exhaustive)
 - Ninja
-- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), already included in the main branch, due for LLVM 13)
+- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), included from LLVM 12+)
 - Boost (built for Clang toolchain, tested with 1.70)
 - Python 3
 
