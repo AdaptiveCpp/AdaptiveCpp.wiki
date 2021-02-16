@@ -4,7 +4,7 @@ Also NOTE: this requires a Clang Plugin and Clang CUDA, which both are not offic
 
 ## Dependencies (non-exhaustive)
 - Ninja
-- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), included from LLVM 12+)
+- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), included in LLVM 12+)
 - Boost (built for Clang toolchain, tested with 1.70)
 - Python 3
 
@@ -25,7 +25,7 @@ A full install might look like this:
 ```batch
 git clone https://github.com/llvm/llvm-project llvm
 cd llvm
-@rem if not using LLVM 13 execute the next line:
+@rem if not using LLVM 12+ execute the next line:
 @rem git am --3way --ignore-space-change --keep-cr "D69322.diff"
 @rem check whether there were merge conflicts.. and if so, solve them
 mkdir build && cd build
