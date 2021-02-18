@@ -34,6 +34,8 @@ set CXX=cl
 cmake ../llvm -G Ninja -DCMAKE_INSTALL_PREFIX=<INSTALL_PREFIX> -DLLVM_ENABLE_PROJECTS="clang;lld" -DLLVM_EXPORT_SYMBOLS_FOR_PLUGINS=ON -DLLVM_ENABLE_RTTI=ON -DLLVM_TARGETS_TO_BUILD=X86 -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ninja
 ninja install
+@rem the clang lib required for the hipSYCL plugin is not installed, do it manually
+copy RelWithDebInfo\lib\clang.lib <INSTALL_PREFIX>/lib
 ```
 
 You might want to add your `<INSTALL PREFIX>` to your PATH variable. Otherwise, all steps below require you to actively specify the full path to clang.
