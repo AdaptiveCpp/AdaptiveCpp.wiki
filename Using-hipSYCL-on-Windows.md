@@ -1,14 +1,15 @@
 # Using hipSYCL on Windows
 It is possible to make the OpenMP and CUDA backend work on Windows, but currently requires going through some manual steps.
 Also NOTE: this requires a Clang Plugin and Clang CUDA, which both are not officially supported on Windows. Thus this is considered highly experimental.
+We are providing compatible LLVM 11.1 and Boost 1.75 binaries to ease the process. The binaries require the [VC++ 2019 redistributable](https://aka.ms/vs/16/release/vc_redist.x64.exe) to be installed.
 
 ## Dependencies (non-exhaustive)
 - Ninja
-- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), included in LLVM 12+)
-- Boost (built for Clang toolchain, tested with 1.70)
+- LLVM (patched with [D69322](https://reviews.llvm.org/D69322), included in LLVM 12+, [prebuilt 11.1.0 binary](http://repo.urz.uni-heidelberg.de/sycl/windows/llvm.7z))
+- Boost (built for Clang toolchain, tested with 1.70 and 1.75, [prebuilt 1.75 binary](http://repo.urz.uni-heidelberg.de/sycl/windows/boost_1_75_0.7z))
 - Python 3
 
-hipSYCL depends on boost and mostly uses Clang for compilation. Thus these are our main dependencies.
+hipSYCL depends on Boost and mostly uses Clang for compilation. Thus these are our main dependencies.
 
 ### Getting the LLVM with plugin support
 LLVM currently does not officially support Clang plugins on Windows. As hipSYCL requires the use of a Clang plugin for compiling for CUDA, LLVM has to be built manually:
