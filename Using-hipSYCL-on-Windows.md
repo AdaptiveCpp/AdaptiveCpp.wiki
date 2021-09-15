@@ -81,3 +81,11 @@ This is super likely to happen and something that worked today might stop workin
 
 ### Something is not found or there is a parsing error
 Windows is special when it comes to paths, so check, whether you have any whitespaces in a path and if so, try adding quotes around the path. Also, avoid using backslashes `\` in paths and instead just replace them with forward-slashes `/`.
+
+## Known issues
+### Itanium and MS-ABI mismatch
+CUDA uses the Itanium ABI on Windows (regardless of Clang / NVCC). As host code still uses MS-ABI there, mismatches regarding struct/class layout are possible. One such example is the empty bases issue, which was fixed for `sycl::accessor` in [#623](https://github.com/illuhad/hipSYCL/pull/623).
+There isn't much we can do about this but hope that [MSVC changes it's ABI](https://devblogs.microsoft.com/cppblog/optimizing-the-layout-of-empty-base-classes-in-vs2015-update-2-3/) sooner than later or Clang adds a [warning](https://bugs.llvm.org/show_bug.cgi?id=51689) for these cases.
+
+### MS-STL versions incompatible with Clang CUDA
+Due to a version check introduced in the [MS-STL](https://github.com/microsoft/STL/commit/2ce62b58489bcf93f81a39d883597e666bc34bfe), Clang CUDA cannot be used with a current version of the MS-STL. Two workarounds are possible: use a version without that change (probably broken since 16.10) or apply the [proposed patch](https://github.com/microsoft/STL/pull/2075).
