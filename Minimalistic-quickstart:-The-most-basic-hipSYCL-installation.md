@@ -5,7 +5,7 @@ If you need to install hipSYCL quickly with minimal dependencies, you can use th
 This will install hipSYCL into the current working directory in a VERY minimal configuration:
 The installation will only support CPU and no LLVM compiler acceleration of SYCL kernels.
 
-For production use and performance, this may not be ideal, but if you just quickly want to have a SYCL implementation, it might be perfect.
+For production use and performance, this may not be ideal, but if you just quickly want to have a SYCL implementation, it might be perfect. For example, if you just need an installation for development, or if you have a classroom of students who need SYCL quickly.
 
 The only dependencies required are:
  * Your default system compiler must support C++17 and OpenMP
