@@ -17,6 +17,6 @@ Make sure these dependencies are satisfied and then execute:
 
 ```
 cd /directory/where/you/wish/to/install/hipsycl
-curl https://raw.githubusercontent.com/illuhad/hipSYCL/develop/install/scripts/hipsycl-minimal-install.sh
+curl -o hipsycl-minimal-install.sh https://raw.githubusercontent.com/illuhad/hipSYCL/develop/install/scripts/hipsycl-minimal-install.sh
 sh ./hipsycl-minimal-install.sh
 ```
