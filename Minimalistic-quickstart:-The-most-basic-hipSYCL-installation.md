@@ -12,6 +12,7 @@ The only dependencies required are:
  * You need to have installed the boost.context and boost.fiber libraries, including development files (e.g. on Ubuntu, the libboost-all-dev package).
  * python 3
  * cmake
+ * git
 
 Make sure these dependencies are satisfied and then execute:
 
