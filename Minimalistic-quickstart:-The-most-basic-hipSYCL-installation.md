@@ -1,4 +1,4 @@
-# The quickest and most minimal hipSYCL installation
+
 
 If you need to install hipSYCL quickly with minimal dependencies, you can use the following commands.
 
