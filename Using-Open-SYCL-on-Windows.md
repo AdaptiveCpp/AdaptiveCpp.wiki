@@ -1,4 +1,4 @@
-# Using hipSYCL on Windows
+# Using Open SYCL on Windows
 It is possible to make the OpenMP and CUDA backend work on Windows, but currently requires going through some manual steps.
 Also NOTE: this requires a Clang Plugin and Clang CUDA, which both are not officially supported on Windows. Thus this is considered highly experimental.
 We are providing compatible LLVM 11.1 and Boost 1.75 binaries to ease the process. The binaries require the [VC++ 2019 redistributable](https://aka.ms/vs/16/release/vc_redist.x64.exe) to be installed (which you most likely already have).
@@ -9,10 +9,10 @@ We are providing compatible LLVM 11.1 and Boost 1.75 binaries to ease the proces
 - Boost (built for Clang toolchain, tested with 1.70 and 1.75, [prebuilt 1.75 binary](http://repo.urz.uni-heidelberg.de/sycl/windows/boost_1_75_0.7z))
 - Python 3
 
-hipSYCL depends on Boost and mostly uses Clang for compilation. Thus these are our main dependencies.
+Open SYCL depends on Boost and mostly uses Clang for compilation. Thus these are our main dependencies.
 
 ### Getting the LLVM with plugin support
-LLVM currently does not officially support Clang plugins on Windows. As hipSYCL requires the use of a Clang plugin for compiling for CUDA, LLVM has to be built manually:
+LLVM currently does not officially support Clang plugins on Windows. As Open SYCL requires the use of a Clang plugin for compiling for CUDA, LLVM has to be built manually:
 
 - Get the LLVM source (e.g. `git clone https://github.com/llvm/llvm-project`)
 - Apply the required [patch](https://reviews.llvm.org/D69322)
@@ -35,7 +35,7 @@ set CXX=cl
 cmake ../llvm -G Ninja -DCMAKE_INSTALL_PREFIX=<INSTALL_PREFIX> -DLLVM_ENABLE_PROJECTS="clang;lld" -DLLVM_EXPORT_SYMBOLS_FOR_PLUGINS=ON -DLLVM_ENABLE_RTTI=ON -DLLVM_TARGETS_TO_BUILD=X86 -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ninja
 ninja install
-@rem the clang lib required for the hipSYCL plugin is not installed, do it manually
+@rem the clang lib required for the Open SYCL plugin is not installed, do it manually
 copy RelWithDebInfo\lib\clang.lib <INSTALL_PREFIX>/lib
 ```
 
@@ -52,11 +52,11 @@ bootstrap.bat
 ```
 For faster building, you might want to add `--with-fiber --with-context --with-test`.
 
-## Building hipSYCL
-Now that we have all dependencies installed, we can go about building hipSYCL, just as one would for any other platform.
+## Building Open SYCL
+Now that we have all dependencies installed, we can go about building Open SYCL, just as one would for any other platform.
 
-Change over to your hipSYCL clone.
-Note, hipSYCL is currently not ready to work with multi-config build tools like the Visual Studio generators, thus ninja is the recommended build tool.
+Change over to your Open SYCL clone.
+Note, Open SYCL is currently not ready to work with multi-config build tools like the Visual Studio generators, thus ninja is the recommended build tool.
 ```shell
 mkdir build && cd build
 # Configure with CMake, standard mechanisms for issues apply
@@ -65,10 +65,10 @@ ninja
 ninja install # might want to add a -DCMAKE_INSTALL_PREFIX=<INSTALL_PREFIX> to the CMake command above to install locally..
 ```
 
-As Windows has no idea about `-rpath`, to use hipSYCL in a project, you either have to copy `hipSYCL-rt.dll` next to your executable or ensure that `<INSTALL_PREFIX>/bin` is in your `PATH`.
+As Windows has no idea about `-rpath`, to use Open SYCL in a project, you either have to copy `hipSYCL-rt.dll` next to your executable or ensure that `<INSTALL_PREFIX>/bin` is in your `PATH`.
 
 ## Pitfalls
-### `python.exe` not found or Microsoft Store always opens when trying to build with hipSYCL
+### `python.exe` not found or Microsoft Store always opens when trying to build with Open SYCL
 Ensure your python installation is activated (in case of virtual environments or Anaconda), your python.exe is in your system path.
 
 If the MS Store always opens, when executing `python`, remove the dummy `python.exe`s as explained [here](https://stackoverflow.com/a/58773979/3452807).
