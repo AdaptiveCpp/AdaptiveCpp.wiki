@@ -23,7 +23,7 @@ Con:
 * May be associated with LibreOffice projects?
   * There are also other projects like LibreSSL.
 
-# SYCLlibre
+# SYCLibre
 
 Pro:
 * Same focus as Open SYCL/LibreSYCL names
