@@ -84,3 +84,4 @@ Con:
   * I'm not sure the omni-prefix is that tied to Omni-Path. E.g. there's also OmniOS.
 * There's already https://www.omnigroup.com/ with products that are named OmniSomething. Not sure how well-known these are and if there's a potential for confusion.
 
+# beSYCL
