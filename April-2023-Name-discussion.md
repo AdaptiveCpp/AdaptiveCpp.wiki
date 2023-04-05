@@ -1,6 +1,17 @@
 
 Name proposals:
 
+Note some of the guidelines for names that, while not set in stone, are probably reasonable:
+* From the old name hipSYCL, we have learned that it can be dangerous to focus on some technical aspect in the name. Technical aspects, the architecture, or even focus of the project may change over time, leading to names that can be outdated. We don't want to make the same mistake twice.
+* Similarly, names that can potentially limit the project's future growth by assigning it to some particular niche are not desirable. For example, focusing on the HPC or academic use case.
+* It is also unclear whether a name is beneficial that employs some pun based on SYCL (e.g. biSYCL, uniSYCL etc), as such a name could also be perceived as too playful and not fitting for one of the three major SYCL implementations - a tool that wants to attract serious production usage.
+* We've therefore decided to focus on what the project needs for the future: A strong community that is open and welcoming to new users and contributors outside of our existing team, such that the project is ultimately carried by more shoulders, can develop quicker, and be more resilient. Open SYCL was our choice to express this.
+
+Some weaker arguments:
+* Having SYCL in the name is good for search engines, and continuity with the old name hipSYCL
+* In principle names of similar letter count as hipSYCL make it easier to transition to the new name, as logo, slide layout, code formatting etc can mostly remain the same.
+
+
 # LibreSYCL
 
 Pro:
