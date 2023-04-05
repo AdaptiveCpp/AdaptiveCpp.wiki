@@ -62,6 +62,7 @@ Con:
 # LightSYCL
 
 Pro:
+*
 Con:
 * May be perceived as a "simplified SYCL", as opposed to to a full-fledged SYCL implementation
 
