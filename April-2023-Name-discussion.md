@@ -85,3 +85,9 @@ Con:
 * There's already https://www.omnigroup.com/ with products that are named OmniSomething. Not sure how well-known these are and if there's a potential for confusion.
 
 # beSYCL
+Pro:
+* Short
+* Sounds "open" and "libre"
+
+Con:
+* May sound too much like beOS
