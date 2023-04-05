@@ -1,7 +1,7 @@
 
 Name proposals:
 
-Note some of the guidelines for names that, while not set in stone, are probably reasonable:
+Note some of the guidelines that were used to find the previous name Open SYCL. These guidelines, while not set in stone, are probably reasonable:
 * From the old name hipSYCL, we have learned that it can be dangerous to focus on some technical aspect in the name. Technical aspects, the architecture, or even focus of the project may change over time, leading to names that can be outdated. We don't want to make the same mistake twice.
 * Similarly, names that can potentially limit the project's future growth by assigning it to some particular niche are not desirable. For example, focusing on the HPC or academic use case.
 * It is also unclear whether a name is beneficial that employs some pun based on SYCL (e.g. biSYCL, uniSYCL etc), as such a name could also be perceived as too playful and not fitting for one of the three major SYCL implementations - a tool that wants to attract serious production usage.
