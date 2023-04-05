@@ -91,3 +91,4 @@ Pro:
 
 Con:
 * May sound too much like beOS
+* I'm unsure if people would understand what the name is about at first glance.
