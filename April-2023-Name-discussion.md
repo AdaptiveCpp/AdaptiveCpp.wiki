@@ -103,4 +103,4 @@ Pro:
 
 Con:
 * May not be evident that `Lib` comes from `Libre`
-* `Lib` is generally used as abbreviation for `library`. That might be associated with library-only, one type of compilation flow that we support as the only major SYCL implementation.
+* `Lib` is generally used as abbreviation for `library`. That might be associated with library-only, one type of compilation flow that we support as the only major SYCL implementation. We do also support more powerful compilation flows, so that name might be perceived as downplaying our capabilities.
