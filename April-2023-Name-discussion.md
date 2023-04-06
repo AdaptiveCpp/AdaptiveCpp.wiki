@@ -48,6 +48,8 @@ Pro:
 Con:
 * Misinterpretation as "university SYCL"?
 * Maybe too playful pun?
+* Two steps back from triSYCL?
+* I'm not sure the pun and association with unicycle is desirable. Unicycles are unstable, require expert knowledge to use, and are exclusively for entertainment, not for production. All these things seem like the opposite of what we want to be.
 
 # FreeSYCL
 
