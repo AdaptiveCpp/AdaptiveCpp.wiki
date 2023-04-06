@@ -92,3 +92,12 @@ Pro:
 Con:
 * May sound too much like beOS
 * I'm unsure if people would understand what the name is about at first glance.
+
+# LibSYCL
+
+Pro:
+* Expresses similar focus as Open SYCL (`Lib` is an abbreviation for `Libre`)
+* Rolls off the tongue easily, as hipSYCL does
+
+Con:
+* May not be evident that `Lib` comes from `Libre`
