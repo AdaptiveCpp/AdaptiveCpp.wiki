@@ -132,3 +132,38 @@ Pro:
 Con:
 * some people might tie it in with AnyDSL (though, how many ppl know that..? :))
 * "just any SYCL implementation" might have a negative connotation?
+
+# OurSYCL
+
+Pro:
+* Meaning: Open, Universal, Robust SYCL. Additionally, also strongly emphasizes the community.
+* Nobody can refer to the project without verbally joining the community, making the name extremely inclusive. A good property for a project seeking to broaden its user/contributor base
+* Very easy to remember
+* 3 letters -> hipSYCL code formatting not impacted
+
+Con:
+* Will it be taken seriously?
+   * It worked for MySQL
+
+# UltraSYCL
+
+Pro:
+* Ultra literally means beyond, so this focuses on the implementation being very modern and testing out new approaches
+* Additionally, it is a very bold name that claims some kind of greatness
+
+Con:
+* Does it sound immature?
+   * Worked for UltraSparc :-)
+
+
+# HyperSYCL
+
+Pro:
+* Hyper literally means above, so this focuses on the implementation being very modern and testing out new approaches
+* Additionally, it is a very bold name that claims some kind of greatness
+* Looks and sounds similar to hipSYCL, so creates a clear continuity while being distinct.
+
+Con:
+* Even more immature than UltraSYCL?
+*
+
