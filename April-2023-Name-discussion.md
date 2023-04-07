@@ -145,6 +145,7 @@ Pro:
 Con:
 * Will it be taken seriously?
    * It worked for MySQL
+* Due to the mentioned side effect, we should check with Khronos whether they have marketing concerns with that name
 
 # UltraSYCL
 
