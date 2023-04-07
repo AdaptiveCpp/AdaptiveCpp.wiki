@@ -111,6 +111,7 @@ Pro:
 * positive connotation: upcycling
 * * reflects the current state of the project: reuse existing low-level backends by building something better on top of them
 * * * but it's open to interpretation, so we're not locked into this meaning
+* * * That is already no longer really true with the single-pass compiler.
 * pun-ny, but not too obvious.
 * short, easy to pronounce (up-sickle), easy to remember, similar to hipSYCL.
 * Meaning: universal portable SYCL
@@ -119,6 +120,8 @@ Pro:
 
 Con:
 * meaning not immediately clear
+* If we want up to have a meaning as acronym for up, this meaning must be clearly communicated. Otherwise, what is the point of that additional meaning? That however would mean that the meaning cannot be changed later that easily.
+* Would it be pronounced u-p-SYCL or up-SYCL?
 
 # anySYCL
 
