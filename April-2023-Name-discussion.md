@@ -140,6 +140,7 @@ Pro:
 * Nobody can refer to the project without verbally joining the community, making the name extremely inclusive. A good property for a project seeking to broaden its user/contributor base
 * Very easy to remember
 * 3 letters -> hipSYCL code formatting not impacted
+* While not being a pun per se, the name is a bit "fun" and meme-y
 
 Con:
 * Will it be taken seriously?
