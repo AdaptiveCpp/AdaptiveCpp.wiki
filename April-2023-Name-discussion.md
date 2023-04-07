@@ -164,6 +164,7 @@ Con:
 Pro:
 * Hyper literally means above, so this focuses on the implementation being very modern and testing out new approaches
 * Additionally, it is a very bold name that claims some kind of greatness
+* Implies performance
 * Looks and sounds similar to hipSYCL, so creates a clear continuity while being distinct.
 
 Con:
