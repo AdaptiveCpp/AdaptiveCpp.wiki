@@ -109,8 +109,13 @@ Con:
 
 Pro:
 * positive connotation: upcycling
-* pun-ny
+* * reflects the current state of the project: reuse existing low-level backends by building something better on top of them
+* * * but it's open to interpretation, so we're not locked into this meaning
+* pun-ny, but not too obvious.
+* short, easy to pronounce (up-sickle), easy to remember, similar to hipSYCL.
 * Meaning: universal portable SYCL
+* * can be changed later, depending on project direction: Universal/Unified/Ultra; Portable/Performant/Perfect/Popular; Uni-Pass.
+* Unique (Google only finds a few small cafés; unlikely to have trademark clash in a completely different field)
 
 Con:
 * meaning not immediately clear
