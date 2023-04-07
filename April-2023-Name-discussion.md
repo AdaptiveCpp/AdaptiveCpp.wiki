@@ -136,7 +136,7 @@ Con:
 # OurSYCL
 
 Pro:
-* Meaning: Open, Universal, Robust SYCL. Additionally, also strongly emphasizes the community.
+* Meaning: Open, Universal, Robust SYCL. Additionally, also strongly emphasizes the community. This makes this name touch a lot of aspects that are important to us - more than most of the other suggestions.
 * Nobody can refer to the project without verbally joining the community, making the name extremely inclusive. A good property for a project seeking to broaden its user/contributor base
 * Very easy to remember
 * 3 letters -> hipSYCL code formatting not impacted
