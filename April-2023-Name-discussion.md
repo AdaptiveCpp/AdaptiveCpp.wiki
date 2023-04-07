@@ -50,6 +50,7 @@ Con:
 * Maybe too playful pun?
 * Two steps back from triSYCL?
 * I'm not sure the pun and association with unicycle is desirable. Unicycles are unstable, require expert knowledge to use, and are exclusively for entertainment, not for production. All these things seem like the opposite of what we want to be.
+* The "uni" can be misinterpreted as focusing on one particular thing, when in fact we support probably more compilation flows than any other implementation.
 
 # FreeSYCL
 
