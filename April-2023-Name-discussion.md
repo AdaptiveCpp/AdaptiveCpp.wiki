@@ -28,6 +28,8 @@ Con:
 Pro:
 * Same focus as Open SYCL/LibreSYCL names
 * Rolls off the tongue easily ("si-co-li-bre")
+* Pick a new puntastic name, get a mascot for free!
+   * "Colibri" is a word used in some languages to refer to hummingbirds, which are known to be cute
 
 Con:
 * Unclear pronunciation
