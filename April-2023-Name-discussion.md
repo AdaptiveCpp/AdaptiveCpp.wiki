@@ -27,10 +27,13 @@ Con:
 
 Pro:
 * Same focus as Open SYCL/LibreSYCL names
+* Rolls off the tongue easily ("si-co-li-bre")
 
 Con:
 * Unclear pronunciation
+   * ? ~is it? Doesn't look worse than SYCL itself itself
 * Why prefer it over LibreSYCL, which also provides the reputation boost due to well-respected naming scheme LibreX?
+   * Pronunciation is easier and ends up having a bit more personality? Avoids the association mentioned above
 
 # CommunitySYCL
 
