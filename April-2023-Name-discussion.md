@@ -34,6 +34,7 @@ Pro:
 Con:
 * Unclear pronunciation
    * ? ~is it? Doesn't look worse than SYCL itself itself
+      * Everybody in the SYCL world at least knows how to pronounce SYCL. Due to the shared L between SYCL and Libre though, I would genuinely not know how to pronounce it. At least to me the additional "o" in the pronunciation seems pretty surprising.
 * Why prefer it over LibreSYCL, which also provides the reputation boost due to well-respected naming scheme LibreX?
    * Pronunciation is easier and ends up having a bit more personality? Avoids the association mentioned above
 
