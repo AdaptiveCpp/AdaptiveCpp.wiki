@@ -188,3 +188,20 @@ Con:
 * We better deliver really good performance, otherwise the name can also be a burden!
 
 
+# FaSYCL or FasSYCL
+
+Pro:
+* Pun for fascicle, "A separately published instalment of a book or other printed work" 
+* F: Free / FOSS;  A: ? ; S: ?
+
+Con:
+* Too literary, runs the risk of becoming an esoteric name
+
+
+# FOSYCL / FOSSYCL
+
+Pro:
+* (F)ree and (O)pen Source SYCL
+
+Con:
+* Possible issues with other SYCL implementations, since they're also open source?
