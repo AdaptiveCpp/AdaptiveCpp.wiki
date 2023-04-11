@@ -192,7 +192,7 @@ Con:
 
 Pro:
 * Pun for fascicle, "A separately published instalment of a book or other printed work" 
-* F: Free / FOSS;  A: ? ; S: ?
+* F: Free or FOSS;  A: ? ; S: ?
 
 Con:
 * Too literary, runs the risk of becoming an esoteric name
@@ -201,7 +201,18 @@ Con:
 # FOSYCL / FOSSYCL
 
 Pro:
-* (F)ree and (O)pen Source SYCL
+* Trivial expansion of the abbreviation is (F)ree and (O)pen Source SYCL
 
 Con:
 * Possible issues with other SYCL implementations, since they're also open source?
+
+
+# VerSYCL
+
+Pro:
+* Wordplay on the versatile [German verb-prefix ver-'](https://yourdailygerman.com/german-prefix-ver-explained/).
+* Opens up the possibility of using the name as a verb
+* In English, it is a religious pun for versicle, "a short sentence said or sung by the minister in a church service, to which the congregation gives a response".
+
+Con:
+* No idea what the abbreviation VER would stand for
