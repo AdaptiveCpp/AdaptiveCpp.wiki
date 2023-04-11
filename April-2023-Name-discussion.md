@@ -188,7 +188,7 @@ Con:
 * We better deliver really good performance, otherwise the name can also be a burden!
 
 
-# FaSYCL or FasSYCL
+# Fa(s)SYCL
 
 Pro:
 * Pun for fascicle, "A separately published instalment of a book or other printed work" 
@@ -198,7 +198,7 @@ Con:
 * Too literary, runs the risk of becoming an esoteric name
 
 
-# FOSYCL or  FOSSYCL
+# FO(S)SYCL
 
 Pro:
 * Trivial expansion of the abbreviation is (F)ree and (O)pen Source SYCL
@@ -210,8 +210,8 @@ Con:
 # VerSYCL
 
 Pro:
-* Wordplay on the versatile [German verb-prefix ver-'](https://yourdailygerman.com/german-prefix-ver-explained/).
-* Opens up the possibility of using the name as a verb
+* Wordplay on the versatile German [verb-prefix 'ver-'](https://yourdailygerman.com/german-prefix-ver-explained/).
+* Opens up the possibility of using the name as a verb :) 
 * In English, it is a pun for versicle, "a short sentence said or sung by the minister in a church service, to which the congregation gives a response".
 
 Con:
