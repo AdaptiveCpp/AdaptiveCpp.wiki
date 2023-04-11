@@ -225,3 +225,11 @@ Pro:
 
 Con:
 * Not convinced about having the abbreviation at the back
+
+# SmartSYCL
+
+Pro:
+* Implies the goal of a modern SYCL implementation with clever approaches without being too specific about it
+
+Con:
+* 
