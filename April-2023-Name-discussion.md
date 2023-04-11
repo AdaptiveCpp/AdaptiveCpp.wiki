@@ -198,7 +198,7 @@ Con:
 * Too literary, runs the risk of becoming an esoteric name
 
 
-# FOSYCL / FOSSYCL
+# FOSYCL or  FOSSYCL
 
 Pro:
 * Trivial expansion of the abbreviation is (F)ree and (O)pen Source SYCL
@@ -212,7 +212,16 @@ Con:
 Pro:
 * Wordplay on the versatile [German verb-prefix ver-'](https://yourdailygerman.com/german-prefix-ver-explained/).
 * Opens up the possibility of using the name as a verb
-* In English, it is a religious pun for versicle, "a short sentence said or sung by the minister in a church service, to which the congregation gives a response".
+* In English, it is a pun for versicle, "a short sentence said or sung by the minister in a church service, to which the congregation gives a response".
 
 Con:
 * No idea what the abbreviation VER would stand for
+
+
+# SYCLis
+
+Pro:
+* Pun for the bird, Sicalis
+
+Con:
+* Not convinced about having the abbreviation at the back
