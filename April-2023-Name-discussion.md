@@ -233,3 +233,11 @@ Pro:
 
 Con:
 * 
+
+# MaxSYCL
+
+Pro:
+* Bold name, implies to be a "maximum" among SYCL implementations (while allowing a lot of other interpretations)
+
+Con:
+*
