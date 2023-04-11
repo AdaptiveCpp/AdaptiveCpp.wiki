@@ -177,3 +177,14 @@ Con:
 * Even more immature than UltraSYCL?
 *
 
+# FastSYCL
+
+Pro:
+* Easy to remember
+* Clear meaning
+* Name is likely to attract users and contributors
+
+Con:
+* We better deliver really good performance, otherwise the name can also be a burden!
+
+
