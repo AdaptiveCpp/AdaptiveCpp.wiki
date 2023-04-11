@@ -205,7 +205,7 @@ Pro:
 
 Con:
 * Possible issues with other SYCL implementations, since they're also open source?
-
+   * This applies also already to the current name, Open SYCL. I think that implementation names do not claim exclusivity, and this also applies to the other implementations: E.g. ComputeCpp does not claim it's better suited for compute than other implementations, and Data Parallel C++ does not claim to be the only implementation supporting data parallelism.
 
 # VerSYCL
 
