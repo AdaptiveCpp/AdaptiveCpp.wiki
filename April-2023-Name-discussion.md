@@ -140,7 +140,7 @@ Con:
 * some people might tie it in with AnyDSL (though, how many ppl know that..? :))
 * "just any SYCL implementation" might have a negative connotation?
 
-# OurSYCL
+# OurSYCL (Open, Universal & Robust SYCL)
 
 Pro:
 * Meaning: Open, Universal, Robust SYCL. Additionally, also strongly emphasizes the community. This makes this name touch a lot of aspects that are important to us - more than most of the other suggestions.
