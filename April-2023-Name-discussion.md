@@ -241,3 +241,11 @@ Pro:
 
 Con:
 *
+
+# OptiSYCL
+
+Pro:
+* Bold name, implies to be an "optimum" among SYCL implementations (while allowing a lot of other interpretations, such as optimal performance)
+
+Con:
+* Maybe a bit difficult to pronounce?
