@@ -247,6 +247,7 @@ Con:
 Pro:
 * Bold name, implies to be an "optimum" among SYCL implementations (while allowing a lot of other interpretations, such as optimal performance)
 * Probably easily understood & easy to promote
+* Looks similar to OpenSYCL
 
 Con:
 * Maybe a bit difficult to pronounce due to the pt consonant cluster?
