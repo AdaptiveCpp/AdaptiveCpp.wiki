@@ -129,6 +129,7 @@ Con:
 * meaning not immediately clear
 * If we want up to have a meaning as acronym for up, this meaning must be clearly communicated. Otherwise, what is the point of that additional meaning? That however would mean that the meaning cannot be changed later that easily.
 * Would it be pronounced u-p-SYCL or up-SYCL?
+* As first impression, might seem pretty random and not very engaging?
 
 # anySYCL
 
