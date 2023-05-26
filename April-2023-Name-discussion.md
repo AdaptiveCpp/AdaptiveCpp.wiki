@@ -252,3 +252,12 @@ Pro:
 
 Con:
 * Maybe a bit difficult to pronounce due to the pt consonant cluster?
+
+# OSYCL or O-SCYL
+
+Pro:
+* Can be interpreted as many things (optimum, open, omni) 
+* Easy to pronounce [o-sickle]
+
+Con:
+* 
