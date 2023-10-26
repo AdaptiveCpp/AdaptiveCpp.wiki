@@ -35,7 +35,7 @@ set CXX=cl
 cmake ../llvm -G Ninja -DCMAKE_INSTALL_PREFIX=<INSTALL_PREFIX> -DLLVM_ENABLE_PROJECTS="clang;lld" -DLLVM_EXPORT_SYMBOLS_FOR_PLUGINS=ON -DLLVM_ENABLE_RTTI=ON -DLLVM_TARGETS_TO_BUILD=X86 -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ninja
 ninja install
-@rem the clang lib required for the Open SYCL plugin is not installed, do it manually
+@rem the clang lib required for the AdaptiveCpp plugin is not installed, do it manually
 copy RelWithDebInfo\lib\clang.lib <INSTALL_PREFIX>/lib
 ```
 
@@ -53,7 +53,7 @@ bootstrap.bat
 For faster building, you might want to add `--with-fiber --with-context --with-test`.
 
 ## Building AdaptiveCpp
-Now that we have all dependencies installed, we can go about building Open SYCL, just as one would for any other platform.
+Now that we have all dependencies installed, we can go about building AdaptiveCpp, just as one would for any other platform.
 
 Change over to your AdaptiveCpp clone.
 Note, AdaptiveCpp is currently not ready to work with multi-config build tools like the Visual Studio generators, thus ninja is the recommended build tool.
@@ -65,10 +65,10 @@ ninja
 ninja install # might want to add a -DCMAKE_INSTALL_PREFIX=<INSTALL_PREFIX> to the CMake command above to install locally..
 ```
 
-As Windows has no idea about `-rpath`, to use Open SYCL in a project, you either have to copy `hipSYCL-rt.dll` next to your executable or ensure that `<INSTALL_PREFIX>/bin` is in your `PATH`.
+As Windows has no idea about `-rpath`, to use AdaptiveCpp in a project, you either have to copy `hipSYCL-rt.dll` next to your executable or ensure that `<INSTALL_PREFIX>/bin` is in your `PATH`.
 
 ## Pitfalls
-### `python.exe` not found or Microsoft Store always opens when trying to build with Open SYCL
+### `python.exe` not found or Microsoft Store always opens when trying to build with AdaptiveCpp
 Ensure your python installation is activated (in case of virtual environments or Anaconda), your python.exe is in your system path.
 
 If the MS Store always opens, when executing `python`, remove the dummy `python.exe`s as explained [here](https://stackoverflow.com/a/58773979/3452807).
