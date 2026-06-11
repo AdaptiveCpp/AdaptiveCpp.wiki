@@ -1,4 +1,8 @@
 # Using AdaptiveCpp on Windows
+
+
+**Note: This is outdated and only retained for archival reasons/temporarily until the information is restructured.**
+
 It is possible to make the OpenMP and CUDA backend work on Windows, but currently requires going through some manual steps.
 Also NOTE: this requires a Clang Plugin and Clang CUDA, which both are not officially supported on Windows. Thus this is considered highly experimental.
 We are providing compatible LLVM 11.1 and Boost 1.75 binaries to ease the process. The binaries require the [VC++ 2019 redistributable](https://aka.ms/vs/16/release/vc_redist.x64.exe) to be installed (which you most likely already have).
